@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(pip show:*)",
+      "Bash(pip install:*)",
+      "Bash(python construction_lead_scraper.py:*)",
+      "Bash(python verify_leads_quality.py:*)",
+      "Bash(python view_sample_leads.py:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
